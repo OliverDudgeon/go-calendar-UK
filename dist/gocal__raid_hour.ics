@@ -30,15 +30,16 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260312T070808
+DTSTART:20260313T102303
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:raidhour20261209
-DTSTAMP:20261207T070808Z
-SUMMARY:[RH] Unannounced Raid Hour
+DTSTAMP:20261208T102303Z
+SUMMARY:[RH] Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, 
+ Regieleki\, and Regidrago Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261209/
 URL:https://leekduck.com/events/raidhour20261209/
@@ -47,13 +48,14 @@ DTSTART;TZID=Europe/London:20261209T180000
 DTEND;TZID=Europe/London:20261209T190000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[RH] Unannounced Raid Hour
+DESCRIPTION:[RH] Latias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizio
+ n\, Regieleki\, and Regidrago Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261207T070808Z
+DTSTAMP:20261208T102303Z
 SUMMARY:[RH] Ho-Oh Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261216/
@@ -69,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261207T070808Z
+DTSTAMP:20261208T102303Z
 SUMMARY:[RH] Lugia Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261223/
@@ -85,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261207T070808Z
+DTSTAMP:20261208T102303Z
 SUMMARY:[RH] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
  dorus (Therian Forme) Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
