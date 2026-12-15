@@ -30,14 +30,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260319T131309
+DTSTART:20260320T185917
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261214T131309Z
+DTSTAMP:20261215T185917Z
 SUMMARY:[RH] Ho-Oh Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261216/
@@ -53,7 +53,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261214T131309Z
+DTSTAMP:20261215T185917Z
 SUMMARY:[RH] Lugia Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
  /raidhour20261223/
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261214T131309Z
+DTSTAMP:20261215T185917Z
 SUMMARY:[RH] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Lan
  dorus (Therian Forme) Raid Hour
 DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
@@ -82,6 +82,70 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[RH] Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and
   Landorus (Therian Forme) Raid Hour
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270106
+DTSTAMP:20261215T185917Z
+SUMMARY:[RH] Mega Latios Raid Hour
+DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
+ /raidhour20270106/
+URL:https://leekduck.com/events/raidhour20270106/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+DTSTART;TZID=Europe/London:20270106T180000
+DTEND;TZID=Europe/London:20270106T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RH] Mega Latios Raid Hour
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270113
+DTSTAMP:20261215T185917Z
+SUMMARY:[RH] Mega Latias Raid Hour
+DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
+ /raidhour20270113/
+URL:https://leekduck.com/events/raidhour20270113/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+DTSTART;TZID=Europe/London:20270113T180000
+DTEND;TZID=Europe/London:20270113T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RH] Mega Latias Raid Hour
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270120
+DTSTAMP:20261215T185917Z
+SUMMARY:[RH] Raikou\, Entei\, and Suicune Raid Hour
+DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
+ /raidhour20270120/
+URL:https://leekduck.com/events/raidhour20270120/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+DTSTART;TZID=Europe/London:20270120T180000
+DTEND;TZID=Europe/London:20270120T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RH] Raikou\, Entei\, and Suicune Raid Hour
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raidhour20270127
+DTSTAMP:20261215T185917Z
+SUMMARY:[RH] Reshiram Raid Hour
+DESCRIPTION:Starts at 18:00\, ends at 19:00.\n\nhttps://leekduck.com/events
+ /raidhour20270127/
+URL:https://leekduck.com/events/raidhour20270127/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
+DTSTART;TZID=Europe/London:20270127T180000
+DTEND;TZID=Europe/London:20270127T190000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[RH] Reshiram Raid Hour
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
